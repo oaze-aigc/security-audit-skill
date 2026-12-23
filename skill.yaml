@@ -1,0 +1,15 @@
+name: security_audit
+version: 0.1.0
+description: Defensive security audit for your own code: OWASP-style checklist, secrets and dependency scanning, severity-ranked findings with remediation — no exploit development. 触发词「帮我做安全审计」。
+author: oaze-aigc
+license: MIT
+language: zh-CN
+trigger: 帮我做安全审计
+category: 编程开发
+topics:
+  - security-audit
+  - owasp
+  - agent-skill
+  - claude-skill
+  - defensive-security
+entry: SKILL.md
